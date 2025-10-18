@@ -1,0 +1,13 @@
+smart-adaptive-proxy-starter.zip - archive of the POC project
+README.md - overview, quickstart and RF warning
+LICENSE - MIT
+.docs/ - documentation and playbooks
+src/ - C proxy sources and Makefile
+simulator/ - Python simulator and scenarios
+tools/ - demo and benchmarking scripts
+tests/ - unit and integration tests
+docker/ - Dockerfile and docker-compose placeholders
+ci/ - GitHub Actions workflow skeleton
+examples/ - sample playbooks and configs
+reports/ - sample benchmark reports
+.env.example - placeholder environment variables

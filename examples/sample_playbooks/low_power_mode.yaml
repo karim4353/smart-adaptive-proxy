@@ -1,0 +1,7 @@
+when:
+  rssi_gt: -65
+  packet_loss_lt: 0.01
+actions:
+  - set_compression: true
+  - reduce_retransmit: true
+  - preferred_cipher: CHACHA20

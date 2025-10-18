@@ -1,0 +1,20 @@
+name: CI
+
+on: [push, pull_request]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Build C proxy
+        run: |
+          cd src
+          make
+      # - name: Run python unit tests
+      #   run: |
+      #     pip install pyyaml pytest
+      #     pytest tests/unit -q
+      # - name: Smoke simulator (fast)
+      #   run: |
+      #     python3 simulator/sim_radio.py --scenario simulator/scenarios/normal.yaml

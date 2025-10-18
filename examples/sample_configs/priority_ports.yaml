@@ -1,0 +1,4 @@
+# map ports to priority
+10000-11000: high
+12000-13000: medium
+14000-15000: low

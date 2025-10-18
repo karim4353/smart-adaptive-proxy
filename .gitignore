@@ -1,0 +1,9 @@
+build/
+*.o
+*.so
+*.exe
+*.zip
+.env
+certs/
+logs/
+*/.pytest_cache

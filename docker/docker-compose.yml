@@ -1,0 +1,10 @@
+version: '3'
+services:
+  proxy:
+    build: ./docker
+    ports:
+      - "15000:15000"
+      - "9100:9100"
+  simulator:
+    image: python:3.10
+    command: bash -c "pip install pyyaml && python3 simulator/sim_radio.py --scenario simulator/scenarios/normal.yaml"

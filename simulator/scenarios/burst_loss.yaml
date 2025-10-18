@@ -1,0 +1,14 @@
+duration: 6
+timeline:
+  - delay: 0.5
+    rssi: -70
+    loss: 0.0
+    jitter: 5
+    rtt: 40
+    throughput: 1200
+  - delay: 1
+    rssi: -70
+    loss: 0.5
+    jitter: 100
+    rtt: 500
+    throughput: 50

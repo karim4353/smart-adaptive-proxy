@@ -1,0 +1,7 @@
+when:
+  rssi_lt: -85
+  packet_loss_gt: 0.1
+actions:
+  - set_compression: false
+  - increase_retransmit: true
+  - preferred_cipher: AES-GCM

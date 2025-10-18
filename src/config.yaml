@@ -1,0 +1,5 @@
+# runtime config (read by proxy at startup - minimal parser expected)
+listen: 0.0.0.0:15000
+backend: 127.0.0.1:16000
+metrics_listen: 0.0.0.0:9100
+radiosvc_port: 17000
